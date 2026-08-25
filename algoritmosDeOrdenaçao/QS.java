@@ -1,5 +1,5 @@
 public class QS {
-      private int[] = resposta;
+      private int[] resposta;
     
     public int[] getResposta()  {
         return resposta;
